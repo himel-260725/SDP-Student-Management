@@ -1,0 +1,102 @@
+.bar {
+  background-color: #700000;
+  color: #ffffff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+:global(.dark) .bar {
+  background-color: #210710;
+  border-bottom-color: #380E1C;
+}
+
+.inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0.45rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-size: 0.75rem;
+}
+
+@media (min-width: 1024px) {
+  .inner {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.badgeWrap {
+  flex-shrink: 0;
+}
+
+.officialBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 0.375rem;
+  background-color: rgba(0, 0, 0, 0.3);
+  color: #fde68a;
+  font-weight: 700;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.scroller {
+  flex: 1 1 0%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.itemBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #fef2f2;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.itemBtn:hover .itemTitle {
+  text-decoration: underline;
+}
+
+.urgentTag {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  padding: 0.05rem 0.375rem;
+  border-radius: 0.25rem;
+  background-color: #D40000;
+  color: #ffffff;
+}
+
+.itemTitle {
+  font-weight: 500;
+}
+
+.separator {
+  opacity: 0.5;
+  margin-left: 0.25rem;
+}
+
+.updatedWrap {
+  display: none;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .updatedWrap {
+    display: block;
+  }
+}
+
+.updatedText {
+  font-size: 11px;
+  color: #fecaca;
+  white-space: nowrap;
+}

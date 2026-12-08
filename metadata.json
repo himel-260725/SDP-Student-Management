@@ -1,0 +1,6 @@
+{
+  "name": "City University Events & Clubs (CUEC)",
+  "description": "Central official portal for City University Events & Clubs (CUEC) — Campus Events, Club Wings, Event Registrations, and Digital Event Passes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

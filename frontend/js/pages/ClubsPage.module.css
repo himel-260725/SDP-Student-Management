@@ -1,0 +1,435 @@
+.page {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  justify-content: space-between;
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 1.75rem;
+}
+
+@media (min-width: 1024px) {
+  .header {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+:global(.dark) .header {
+  border-bottom-color: #380E1C;
+}
+
+.kicker {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #D40000;
+}
+
+:global(.dark) .kicker {
+  color: #fca5a5;
+}
+
+.title {
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 800;
+  margin-top: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: #525252;
+  max-width: 42rem;
+  margin-top: 0.35rem;
+  line-height: 1.6;
+}
+
+:global(.dark) .subtitle {
+  color: #bfa5ae;
+}
+
+.clubSwitcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.clubTabBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.7rem 1.15rem;
+  border-radius: 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border: 1px solid #e5e5e5;
+  background-color: #ffffff;
+  color: #262626;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.clubTabBtn:hover {
+  border-color: #D40000;
+}
+
+:global(.dark) .clubTabBtn {
+  background-color: #16060D;
+  border-color: #380E1C;
+  color: #e5e5e5;
+}
+
+.clubTabBtnActive {
+  background-color: #D40000 !important;
+  border-color: #D40000 !important;
+  color: #ffffff !important;
+}
+
+.clubSummaryBanner {
+  background: linear-gradient(135deg, #17060d 0%, #3a0817 100%);
+  color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 1.75rem;
+  border: 1px solid #4d1223;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .clubSummaryBanner {
+    grid-template-columns: 1.5fr 1fr;
+    padding: 2.25rem;
+  }
+}
+
+.statsRow {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+}
+
+.statBox {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 1rem;
+  padding: 0.875rem;
+  text-align: center;
+}
+
+.statNum {
+  font-family: var(--font-mono);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.statLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #fecdd3;
+  margin-top: 0.2rem;
+}
+
+.wingTabsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.wingTabBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.05rem;
+  border-radius: 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  border: 1px solid #e5e5e5;
+  background-color: #ffffff;
+  color: #262626;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.wingTabBtn:hover {
+  border-color: #D40000;
+}
+
+:global(.dark) .wingTabBtn {
+  background-color: #16060D;
+  border-color: #380E1C;
+  color: #e5e5e5;
+}
+
+.wingTabBtnActive {
+  background-color: #D40000 !important;
+  border-color: #D40000 !important;
+  color: #ffffff !important;
+}
+
+.wingCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+:global(.dark) .wingCard {
+  background-color: #16060D;
+  border-color: #380E1C;
+}
+
+.wingBanner {
+  position: relative;
+  height: 15rem;
+  overflow: hidden;
+  background-color: #171717;
+}
+
+.wingBannerImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.wingBannerScrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.35) 55%, rgba(0, 0, 0, 0.15));
+}
+
+.wingBannerContent {
+  position: absolute;
+  left: 1.75rem;
+  right: 1.75rem;
+  bottom: 1.5rem;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.scheduleBar {
+  background-color: #fafafa;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 1rem 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .scheduleBar {
+    grid-template-columns: 1fr 1fr auto;
+  }
+}
+
+:global(.dark) .scheduleBar {
+  background-color: #1E0712;
+  border-bottom-color: #3D101E;
+}
+
+.detailGrid {
+  padding: 1.75rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media (min-width: 1024px) {
+  .detailGrid {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.sectionHeading {
+  font-size: 1rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.visionBox {
+  background-color: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 1rem;
+  padding: 1rem 1.15rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #404040;
+}
+
+:global(.dark) .visionBox {
+  background-color: #1A1B27;
+  border-color: #2d1b24;
+  color: #d4d4d4;
+}
+
+.listStack {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.activityRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.875rem;
+  background-color: #fafafa;
+  border: 1px solid #e5e5e5;
+  font-size: 0.835rem;
+}
+
+:global(.dark) .activityRow {
+  background-color: #1B0710;
+  border-color: #380E1C;
+}
+
+.achievementCard {
+  padding: 0.9rem 1rem;
+  border-radius: 0.875rem;
+  border: 1px solid #fde68a;
+  background-color: #fffbeb;
+  font-size: 0.825rem;
+}
+
+:global(.dark) .achievementCard {
+  background-color: #1B140E;
+  border-color: #3E2818;
+}
+
+.membershipCard {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 1.25rem;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+:global(.dark) .membershipCard {
+  background-color: #1E0911;
+  border-color: #451423;
+}
+
+.sidePanel {
+  background-color: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.25rem;
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+:global(.dark) .sidePanel {
+  background-color: #181926;
+  border-color: #2d1b24;
+}
+
+.convenerRow {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem;
+  border-radius: 0.875rem;
+  background-color: #ffffff;
+  border: 1px solid #ececec;
+}
+
+:global(.dark) .convenerRow {
+  background-color: #12050B;
+  border-color: #380E1C;
+}
+
+.statusPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  width: fit-content;
+}
+
+.statusApproved {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.statusPending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.statusRejected {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.modalCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.5rem;
+  max-width: 36rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-2xl);
+}
+
+:global(.dark) .modalCard {
+  background-color: #151620;
+  border-color: #382026;
+}
+
+.toast {
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.toastSuccess {
+  background-color: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+
+.toastError {
+  background-color: #fef2f2;
+  color: #991b1b;
+  border: 1px solid #fecaca;
+}

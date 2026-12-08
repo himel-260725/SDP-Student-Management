@@ -1,0 +1,48 @@
+.nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e5e5;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding: 0.35rem 0.25rem;
+}
+
+:global(.dark) .nav {
+  background-color: #14050D;
+  border-top-color: #380E1C;
+}
+
+@media (min-width: 768px) {
+  .nav {
+    display: none;
+  }
+}
+
+.itemBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  padding: 0.35rem 0;
+  font-size: 10px;
+  font-weight: 600;
+  color: #525252;
+  cursor: pointer;
+}
+
+:global(.dark) .itemBtn {
+  color: #bfa5ae;
+}
+
+.itemBtnActive {
+  color: #D40000;
+}
+
+:global(.dark) .itemBtnActive {
+  color: #f87171;
+}

@@ -1,0 +1,247 @@
+.page {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+@media (min-width: 640px) {
+  .page {
+    padding-left: 2rem;
+    padding-right: 2rem;
+  }
+}
+
+.header {
+  border-bottom: 1px solid #e5e5e5;
+  padding-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+  .header {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
+
+:global(.dark) .header {
+  border-bottom-color: #380E1C;
+}
+
+.kicker {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #D40000;
+}
+
+:global(.dark) .kicker {
+  color: #fca5a5;
+}
+
+.title {
+  font-size: clamp(1.75rem, 3vw, 2.35rem);
+  font-weight: 800;
+  margin-top: 0.25rem;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: #525252;
+  margin-top: 0.35rem;
+  max-width: 40rem;
+}
+
+:global(.dark) .subtitle {
+  color: #bfa5ae;
+}
+
+.filterCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+:global(.dark) .filterCard {
+  background-color: #16060D;
+  border-color: #380E1C;
+}
+
+.filterGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .filterGrid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.125rem;
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+:global(.dark) .card {
+  background-color: #16060D;
+  border-color: #380E1C;
+}
+
+.cardPinned {
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+}
+
+:global(.dark) .cardPinned {
+  background-color: #200A13;
+  border-color: #7f1d1d;
+}
+
+.cardHighlighted {
+  border-color: #D40000;
+  box-shadow: 0 0 0 2px rgba(212, 0, 0, 0.15);
+}
+
+.cardTopRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  border-bottom: 1px solid #f0f0f0;
+  padding-bottom: 0.75rem;
+}
+
+:global(.dark) .cardTopRow {
+  border-bottom-color: #2b0b16;
+}
+
+.badgesRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.badgeUrgent {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.badgePinned {
+  background-color: #D40000;
+  color: #ffffff;
+}
+
+.badgeCompetition {
+  background-color: #d97706;
+  color: #ffffff;
+}
+
+.badgeImportant {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.badgeNeutral {
+  background-color: #f3f4f6;
+  color: #404040;
+  border-radius: 0.375rem;
+}
+
+:global(.dark) .badgeNeutral {
+  background-color: #262626;
+  color: #d4d4d4;
+}
+
+.content {
+  font-size: 0.875rem;
+  line-height: 1.65;
+  color: #525252;
+}
+
+:global(.dark) .content {
+  color: #d4b8c1;
+}
+
+.cardFooter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-top: 0.25rem;
+}
+
+.iconBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e5e5;
+  background-color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+:global(.dark) .iconBtn {
+  background-color: #14050D;
+  border-color: #380E1C;
+  color: #e5e5e5;
+}
+
+.dangerBtn {
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.modalCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.5rem;
+  max-width: 36rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-2xl);
+}
+
+:global(.dark) .modalCard {
+  background-color: #151620;
+  border-color: #382026;
+}

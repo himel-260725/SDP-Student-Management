@@ -1,0 +1,367 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e5e5;
+  border-radius: 1.25rem;
+  max-width: 28rem;
+  width: 100%;
+  max-height: 92vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-2xl);
+}
+
+:global(.dark) .card {
+  background-color: #151620;
+  border-color: #382026;
+}
+
+.header {
+  background: linear-gradient(135deg, #D40000 0%, #700000 100%);
+  color: #ffffff;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.headerTitle {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+.headerSub {
+  font-size: 0.75rem;
+  color: #fecaca;
+}
+
+.closeBtn {
+  width: 1.85rem;
+  height: 1.85rem;
+  border-radius: 9999px;
+  background-color: rgba(0, 0, 0, 0.28);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.body {
+  padding: 1.25rem 1.5rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.35rem;
+  background-color: #f5f5f5;
+  padding: 0.25rem;
+  border-radius: 0.625rem;
+}
+
+:global(.dark) .tabs {
+  background-color: #101119;
+}
+
+.tabBtn {
+  padding: 0.45rem;
+  border-radius: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #525252;
+  cursor: pointer;
+}
+
+.tabBtnActive {
+  background-color: #ffffff;
+  color: #D40000;
+  box-shadow: var(--shadow-xs);
+}
+
+:global(.dark) .tabBtnActive {
+  background-color: #200912;
+  color: #f87171;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fieldLabel {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  color: #525252;
+}
+
+:global(.dark) .fieldLabel {
+  color: #d4d4d4;
+}
+
+.errorBox {
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.demoSection {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 0.875rem;
+}
+
+:global(.dark) .demoSection {
+  border-top-color: #262626;
+}
+
+.demoLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: #525252;
+  margin-bottom: 0.5rem;
+}
+
+:global(.dark) .demoLabel {
+  color: #d4d4d4;
+}
+
+.demoGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.demoBtn {
+  padding: 0.625rem 0.5rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e5e5e5;
+  background-color: #fafafa;
+  color: #525252;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.demoBtn:active {
+  transform: scale(0.95);
+}
+
+:global(.dark) .demoBtn {
+  background-color: #141520;
+  border-color: #262626;
+  color: #a3a3a3;
+}
+
+.demoBtnEmerald:hover {
+  background-color: #ecfdf5;
+  border-color: #10b981;
+  color: #065f46;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+:global(.dark) .demoBtnEmerald:hover {
+  background-color: rgba(6, 78, 59, 0.45);
+  border-color: #10b981;
+  color: #6ee7b7;
+}
+
+.demoBtnAmber:hover {
+  background-color: #fffbeb;
+  border-color: #f59e0b;
+  color: #92400e;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+}
+
+:global(.dark) .demoBtnAmber:hover {
+  background-color: rgba(120, 53, 15, 0.45);
+  border-color: #f59e0b;
+  color: #fcd34d;
+}
+
+.demoBtnRed:hover {
+  background-color: #fef2f2;
+  border-color: #D40000;
+  color: #D40000;
+  box-shadow: 0 0 0 2px rgba(212, 0, 0, 0.2);
+}
+
+:global(.dark) .demoBtnRed:hover {
+  background-color: rgba(127, 29, 29, 0.45);
+  border-color: #D40000;
+  color: #fca5a5;
+}
+
+.demoIconEmerald {
+  color: #059669;
+}
+
+:global(.dark) .demoIconEmerald {
+  color: #34d399;
+}
+
+.demoIconAmber {
+  color: #d97706;
+}
+
+:global(.dark) .demoIconAmber {
+  color: #fbbf24;
+}
+
+.demoIconRed {
+  color: #D40000;
+}
+
+:global(.dark) .demoIconRed {
+  color: #f87171;
+}
+
+.demoTitle {
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.2;
+  display: block;
+}
+
+.demoSub {
+  font-size: 10px;
+  color: #737373;
+}
+
+.applyBtn {
+  width: 100%;
+  margin-top: 0.5rem;
+  text-align: center;
+  padding: 0.55rem 0.75rem;
+  border-radius: 0.5rem;
+  border: 1px dashed #D40000;
+  background-color: rgba(212, 0, 0, 0.04);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #D40000;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.applyBtn:hover {
+  background-color: #fef2f2;
+}
+
+:global(.dark) .applyBtn {
+  border-color: #f87171;
+  color: #f87171;
+  background-color: rgba(248, 113, 113, 0.08);
+}
+
+:global(.dark) .applyBtn:hover {
+  background-color: #240c15;
+}
+
+.roleBanner {
+  padding: 0.6rem 0.75rem;
+  border-radius: 0.5rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+:global(.dark) .roleBanner {
+  background-color: rgba(212, 0, 0, 0.15);
+  border-color: rgba(248, 113, 113, 0.3);
+  color: #fca5a5;
+}
+
+.successBox {
+  padding: 0.7rem 0.85rem;
+  border-radius: 0.5rem;
+  background-color: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+:global(.dark) .successBox {
+  background-color: rgba(16, 185, 129, 0.14);
+  color: #6ee7b7;
+  border-color: rgba(16, 185, 129, 0.35);
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #D40000;
+  cursor: pointer;
+}
+
+:global(.dark) .backBtn {
+  color: #f87171;
+}
+
+.createAccountRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.8rem;
+  color: #525252;
+}
+
+:global(.dark) .createAccountRow {
+  color: #a3a3a3;
+}
+
+.createAccountBtn {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #D40000;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.createAccountBtn:hover {
+  color: #a30000;
+}
+
+:global(.dark) .createAccountBtn {
+  color: #f87171;
+}
+

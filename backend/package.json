@@ -1,0 +1,16 @@
+{
+  "name": "cuec-backend",
+  "version": "1.0.0",
+  "description": "City University Events & Clubs (CUEC) Express + MongoDB Backend API",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mongoose": "^9.12.3"
+  }
+}
